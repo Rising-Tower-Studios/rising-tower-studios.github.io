@@ -49,19 +49,19 @@
   // ── Picture viewer ──
   // In the order you live them: who you are, the road in, first shelter, the lands, the living, the long nights.
   var shots = [
-    ['hero', 'First, decide who you were.'],
+    ['who', 'First, decide who you were.'],
     ['road', 'Day one. A car, a direction, and nothing on the radio.'],
-    ['len', 'The first door that opens.'],
-    ['nest', 'They come from somewhere.'],
-    ['fight', 'And that some of them are bigger.'],
-    ['build', 'So you start to build.'],
-    ['skills', 'And you learn. Fast, if you want to keep it.'],
+    ['house', 'Some doors still open.'],
+    ['camp', 'A fence and a fire. It is a start.'],
+    ['fight', 'They find you anyway.'],
+    ['keep', 'So you build. Up, if you dare.'],
     ['orchards', 'Further out, the land changes.'],
     ['flooded', 'A town went under here. Most of it stayed.'],
-    ['desert', 'Somebody strung this wire. Somebody still mends it.'],
+    ['desert', 'Somebody cut these steps. Somebody still uses them.'],
     ['frozen', 'The ice holds. Mostly.'],
     ['city', 'Nobody talks about the city.'],
-    ['village', 'And then, smoke. Someone was alive out there.'],
+    ['town', 'Whole towns, left as they were.'],
+    ['fairview', 'And then a mown lawn. Someone is alive out here.'],
     ['fortress', 'Weeks in. The wall is holding.'],
     ['fire', 'For now.'],
     ['arcade', 'Or skip all that. Twenty-eight nights, one light, your friends.']
