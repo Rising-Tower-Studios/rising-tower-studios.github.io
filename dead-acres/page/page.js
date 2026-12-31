@@ -61,7 +61,9 @@
     ['frozen', 'The ice holds. Mostly.'],
     ['city', 'Nobody talks about the city.'],
     ['town', 'Whole towns, left as they were.'],
+    ['convoy', 'Most of what is parked out here can be made to run.'],
     ['fairview', 'And then a mown lawn. Someone is alive out here.'],
+    ['breaks', 'What stands in your way does not have to stay standing.'],
     ['fortress', 'Weeks in. The wall is holding.'],
     ['fire', 'For now.'],
     ['arcade', 'Or skip all that. Twenty-eight nights, one light, your friends.']
