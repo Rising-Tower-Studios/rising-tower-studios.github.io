@@ -306,3 +306,13 @@ footer a { color: var(--mist); }
 @media (max-width: 1000px) { .groups.four { grid-template-columns: repeat(2, 1fr); } }
 .get-note.intel { margin-top: .5rem; font-size: .85rem; opacity: .9; }
 .dl-card .hint { margin-top: -.3rem; opacity: .8; }
+
+/* the browser version: one wide line under the three downloads */
+.get-note.play { margin-top: .45rem; }
+.dl-browser { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 2.5rem; margin: 1.4rem 0 1.6rem; padding: 1.5rem 2.2rem; background: var(--pine); border: 1px solid var(--line); border-radius: 6px; }
+.dl-browser h3 { margin: 0 0 .4rem; text-transform: none; letter-spacing: 0; text-align: left; text-transform: none; letter-spacing: 0; text-align: left; font-size: 1.45rem; line-height: 1.15; color: var(--bone); }
+.dl-browser .fine { margin: 0; max-width: 46rem; text-align: left; }
+.dl-browser .btn { flex: none; white-space: nowrap; }
+@media (max-width: 800px) { .dl-browser { flex-direction: column; align-items: stretch; padding: 1.4rem 1.3rem; } .dl-browser .btn { justify-content: center; } }
+.rights { max-width: 46rem; margin-left: auto; margin-right: auto; }
+.download .rights { margin-bottom: 1rem; }
